@@ -3,7 +3,7 @@
 This is a static clone of the Netflix landing page. I built this primarily to practice HTML and CSS layout techniques, specifically focusing on Flexbox and making the UI responsive across different screen sizes.
 
 
-## 🛠 Tech Stack
+## Tech Stack
 *   **HTML5**
 *   **CSS3** (Flexbox, Media Queries)
 *   **JavaScript** (Basic setup)
@@ -28,4 +28,3 @@ I've organized the code into separate files for better maintainability:
 *   **Visual Accuracy:** Uses standard Netflix colors (`#e50914`) and font styling to match the original vibe.
 
 
-*Created for educational purposes.*
